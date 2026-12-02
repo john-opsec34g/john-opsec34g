@@ -1,82 +1,90 @@
-# John Victory — Junior SOC / Blue Team Analyst
+John Victory Enobong
 
-Security operations professional in training, focused on incident investigation, log analysis, and threat detection. Background in Mass Communication — investigate the technical detail, then write it up so a non-technical stakeholder can act on it.
+Communication | Information Technology | Artificial Intelligence
 
-Two years of self-directed, hands-on training: cloud security, network defense, endpoint protection, and forensic investigation. Every lab is documented — the goal is to show how I think through an investigation, not just list tools I've touched.
+I'm a Communication Arts graduate with a growing interest in technology, artificial intelligence and digital innovation.
 
----
+I enjoy understanding how things work, investigating problems, connecting ideas and exploring how technology can be used to create practical solutions.
 
-## Hands-On Investigations
+My approach combines communication, analytical thinking, technical investigation and continuous learning. I'm not restricted to one discipline; I'm interested in the possibilities that emerge when different fields intersect.
 
-Nine documented investigations in [`soc-analyst-labs`](https://github.com/john-opsec34g/soc-analyst-labs), written up using a consistent SOC-report structure (scope, findings, IOCs, recommended response):
+I'm particularly interested in using AI not just as a conversational tool, but as a means of learning, experimenting, developing solutions and bringing ideas to life.
 
-| Investigation | Focus |
-|---|---|
-| DanaBot Malware — Network Forensics | PCAP analysis, IOC extraction, C2 traffic identification |
-| LLMNR / NBT-NS Poisoning | Network poisoning attack detection and response |
-| Oski (Stealc) Malware Analysis | Credential-stealer behavior analysis |
-| PsExec Hunt | Lateral movement detection, threat hunting |
-| Web Server Compromise — PCAP Analysis | Attack chain reconstruction |
-| Mobile Forensics Case Study | Mobile device evidence handling |
-| Lespion — Insider Threat & OSINT | Insider threat investigation |
-| GrabThePhisher — Phishing Kit Analysis | Phishing infrastructure and threat intel |
-| Memory Forensics — Amadey Trojan | Volatility, memory dump analysis |
+🎯 Areas of Focus
 
-*(Each write-up includes specific findings — timestamps, IOCs, indicators — not just the technique used. See the repo for full detail.)*
+- IT Support & Technical Operations: Troubleshooting, user support, Windows environments and technical documentation.
+- Cybersecurity: Digital forensics, security monitoring, malware analysis and security investigations.
+- Artificial Intelligence: AI evaluation, prompt design, AI-assisted workflows and practical AI applications.
+- Communication & Research: Information analysis, research, technical writing and documentation.
+- Game Development & Creative Technology: Exploring game development, AI-assisted prototyping and interactive experiences.
 
----
+🛠️ Skills & Tools
 
-## Learning Paths Completed (Microsoft Learn / Cisco Networking Academy)
+Communication & Professional Skills
 
-Course content completed, not proctored certifications:
+- Research and information analysis
+- Technical writing and documentation
+- Written communication
+- Critical thinking and problem-solving
+- Information interpretation
+- Independent learning
 
-- Cisco CyberOps Associate (General Analyst)
-- Cisco Junior Cybersecurity Analyst
-- AZ-900: Azure Fundamentals
-- AZ-500: Azure Security Technologies
-- SC-200: Microsoft Security Operations Analyst
-- SC-100: Microsoft Cybersecurity Architect
+IT & Systems
 
-## Certifications — In Progress
+- Windows troubleshooting
+- IT support fundamentals
+- Active Directory laboratory experience
+- User and access management concepts
+- Microsoft Sentinel
+- Splunk
+- Kusto Query Language (KQL)
 
-- CompTIA Security+, Network+, Data+ — course content complete; proctored exam not yet sat
-- ISC2 Certified in Cybersecurity (CC) — completed
-- OverTheWire: Bandit — Level 15+
-- CyberDefenders SOC Labs — Levels 1–3
+Cybersecurity
 
----
+- Digital forensics
+- Malware analysis
+- Security log analysis
+- Incident investigation
+- Threat intelligence
+- MITRE ATT&CK mapping
 
-## Technical Skills
+Programming & AI
 
-**Security Operations** — Alert Triage · Incident Investigation · Log Analysis · Threat Hunting · IOC Extraction · Incident Documentation
+- Python
+- AI-assisted development
+- Gemini API integration
+- Prompt design and instruction analysis
+- AI-assisted security triage
 
-**Tools & Platforms** — Microsoft Sentinel · Wireshark · Volatility · CyberDefenders · Blue Team Labs Online
+Tools & Platforms
 
-**Cloud Security** — Microsoft Azure · Defender for Cloud · KQL (Kusto Query Language)
+- Git and GitHub
+- Microsoft Sentinel
+- Splunk
+- Volatility
+- Windows
+- PowerShell fundamentals
 
-**Networking & Endpoints** — TCP/IP · DNS · HTTP/S · Active Directory · EDR concepts
+🚀 What I'm Currently Building & Exploring
 
-**Operating Systems** — Windows · Linux (command line)
+- An IT Helpdesk and Technical Support simulation.
+- Practical cybersecurity investigation and monitoring projects.
+- AI-assisted tools for security analysis and information processing.
+- Structured AI evaluation exercises.
+- Experiments in AI-assisted game development and interactive applications.
 
----
+I believe in learning by building. I use projects to test ideas, understand unfamiliar technologies and develop skills through practical experience.
 
-## Repositories
+🤝 Open to Opportunities
 
-- [**soc-analyst-labs**](https://github.com/john-opsec34g/soc-analyst-labs) — Documented SOC investigations: malware forensics, PCAP analysis, threat hunting, memory forensics, OSINT, phishing analysis.
-- [**Cybersecurity-note**](https://github.com/john-opsec34g/Cybersecurity---note) — Structured notes from Cisco CyberOps, Junior Analyst training, and OverTheWire Bandit.
+I'm open to entry-level employment, internships, freelance assignments, contract work and collaborative projects across technology, IT support, AI evaluation, research and communication.
 
----
+I'm willing to learn, adapt and contribute in unfamiliar environments. I'm also open to discussing flexible entry-level compensation arrangements as I continue building professional experience.
 
-## What I'm Looking For
+My philosophy: Understand the problem. Explore the possibilities. Build something useful.
 
-- SOC Analyst Level 1 (remote or Nigeria-based)
-- Junior Security Analyst roles
-- Blue Team internships with mentorship and growth potential
+📫 Connect With Me
 
----
+- GitHub: "john-opsec34g" (https://github.com/john-opsec34g)
 
-## Contact
-
-- LinkedIn: linkedin.com/in/john-victory
-- Email: jvictory627@gmail.com
-- Location: Nigeria, open to remote roles globally
+Curious by nature. Always exploring. Learning through building.
