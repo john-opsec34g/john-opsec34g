@@ -1,7 +1,9 @@
 John Victory Enobong
 Uyo, Nigeria | 09047143550 |jvictory627@gmail.com | github.com/john-opsec34g | linkedin.com/in/john-victory
+
 Profile
 Entry-level IT support and security operations candidate with a Communication Arts degree from the University of Uyo and two years of self-directed cybersecurity training. I investigate problems, document them clearly, and explain fixes to non-technical users. Evidence of my work is linked below.
+
 Technical Skills
 • Security operations: log analysis, incident investigation, MITRE ATT&CK mapping, threat intelligence, digital forensics
 • SIEM and queries: Microsoft Sentinel and Splunk (training; query generation in my own tool), KQL, SPL
